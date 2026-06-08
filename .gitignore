@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Nix build outputs (symlinks to /nix/store)
+result
+result-*
+
+# direnv
+.direnv/

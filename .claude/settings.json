@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sw_vers)",
+      "Bash(scutil --get LocalHostName)",
+      "Bash(echo \"LocalHostName: $\\(scutil --get LocalHostName 2>/dev/null\\)\")",
+      "Bash(scutil --get ComputerName)",
+      "Bash(echo \"ComputerName: $\\(scutil --get ComputerName 2>/dev/null\\)\")",
+      "Bash(brew --version)",
+      "Bash(brew list *)",
+      "Bash(brew leaves *)",
+      "Read(//nix/store/2shx8z57scjs1nkfrvcla6r7rg0900qv-darwin-rebuild/bin/**)",
+      "Read(//etc/profiles/per-user/muhammadafnan/bin/**)",
+      "Read(//nix/store/ryilfvdcmmcq9kfb7ka7kh7zcg7sv9qq-rebuild/bin/**)",
+      "Read(//Users/muhammadafnan/.nix-profile/bin/**)",
+      "Read(//nix/store/**)",
+      "Read(//nix/store/8k3a39k5wxvch0ir2lb1pskvwing02lq-ripgrep-15.1.0/bin/**)",
+      "Bash(git config *)",
+      "Bash(gh auth *)",
+      "Bash(git add *)"
+    ]
+  }
+}
